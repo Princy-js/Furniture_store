@@ -1,0 +1,147 @@
+{
+  "navigation": {
+    "main": {
+      "home": "Home",
+      "about": "About",
+      "shop": "Shop",
+      "contact": "Contact"
+    },
+    "footer": {
+      "shop": {
+        "title": "Shop",
+        "livingRoom": "Living Room",
+        "bedroom": "Bedroom",
+        "dining": "Dining"
+      },
+      "info": {
+        "title": "Info",
+        "aboutUs": "About Us",
+        "faqs": "FAQs",
+        "shipping": "Shipping"
+      },
+      "help": {
+        "title": "Help",
+        "contact": "Contact",
+        "trackOrder": "Track Order",
+        "warranty": "Warranty"
+      }
+    }
+  },
+  "footer": {
+  "logoName": "INFURNISH",
+  "newsletter": {
+    "title": "Join the Infurnish Circle",
+    "description": "Get exclusive offers, new arrivals, and style tips delivered to your inbox.",
+    "emailPlaceholder": "Email",
+    "subscribe": "Subscribe"
+  },
+  "social": {
+    "title": "Follow Us",
+    "instagram": "Instagram",
+    "pinterest": "Pinterest",
+    "facebook": "Facebook"
+  },
+  "copyright": "Copyright © 2025 Peterdraw",
+  "privacyPolicy": "Privacy Policy",
+  "termsConditions": "Terms & Conditions"
+},
+"about": {
+  "label": "About Us",
+  "heading": "Furniture with Heart, Made for Living",
+  "description": "Infurnish is more than just a furniture store — it's a destination for conscious living. We handpick every piece to offer high-quality, sustainable, and beautiful furniture that makes your space truly feel like home. With a passion for design and attention to detail, we help you create interiors that reflect your story.",
+  "features": {
+    "items": [
+      {
+        "id": "feature-001",
+        "icon": "leaf",
+        "title": "Sustainable Materials",
+        "description": "Eco-friendly and responsibly sourced"
+      },
+      {
+        "id": "feature-002",
+        "icon": "sofa",
+        "title": "Designed for Everyday Living",
+        "description": "Functional and beautiful furniture"
+      },
+      {
+        "id": "feature-003",
+        "icon": "hammer",
+        "title": "Carefully Crafted by Experts",
+        "description": "Quality craftsmanship in every piece"
+      },
+      {
+        "id": "feature-004",
+        "icon": "truck",
+        "title": "Hassle-Free Delivery & Returns",
+        "description": "Easy shipping and return policy"
+      }
+    ]
+  }
+},
+  "promoBanners": {
+    "items": [
+      {
+        "id": "promo-001",
+        "title": "New Collections Have Arrived",
+        "description": "Explore furniture designed to transform your space — now with up to 30% off",
+        "image": "/images/hero/hero-banner.jpg",
+        "discount": "30% off"
+      },
+      {
+        "id": "promo-002",
+        "title": "Mid-Year Sale is On – Up to 40% Off",
+        "description": "Limited-time savings on best-selling living room and bedroom essentials. Redesign your home for less",
+        "image": "/images/banners/mid-banner.jpg",
+        "discount": "40% off"
+      },
+      {
+        "id": "promo-003",
+        "title": "Ready to Redesign Your Home?",
+        "description": "Explore collections made to transform every space into something special",
+        "image": "/images/banners/mid-banner.jpg"
+      },
+      {
+        "id": "promo-004",
+        "title": "Shop Timeless Furniture for Every Room",
+        "description": "",
+        "image": "/images/banners/shop-banner.png"
+      }
+    ]
+  },
+  "common": {
+    "exploreCollection": "Explore the Collection"
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+    "customers": [
+      {
+        "id": "test-001",
+        "name": "Diego Montegro",
+        "location": "New York, USA",
+        "image": "/images/testimonials/person1.png",
+        "quote": "From delivery to setup, the entire experience was smooth. The quality is unmatched and the design fits perfectly with my minimalist aesthetic."
+      },
+      {
+        "id": "test-002",
+        "name": "Hannah Palmer",
+        "location": "Florida, US",
+        "image": "/images/testimonials/person2.png",
+        "quote": "I love how everything from Infurnish blends so seamlessly into my modern apartment. The sofa I ordered was not only beautiful but incredibly comfortable. Highly recommend!"
+      },
+      {
+        "id": "test-003",
+        "name": "Sarah Mitchell",
+        "location": "California, USA",
+        "image": "/images/testimonials/person1.png",
+        "quote": "The attention to detail in every piece is remarkable. My dining set has become the centerpiece of my home, and guests always ask where I got it from!"
+      },
+      {
+        "id": "test-004",
+        "name": "James Wilson",
+        "location": "Texas, USA",
+        "image": "/images/testimonials/person2.png",
+        "quote": "Exceptional craftsmanship and sustainable materials. Infurnish delivers on their promise of quality furniture that lasts. Worth every penny!"
+      }
+    ]
+  }
+}

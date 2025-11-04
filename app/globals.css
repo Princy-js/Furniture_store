@@ -1,26 +1,106 @@
-@import "tailwindcss";
+
+   /* 🌞 Default Light Theme */
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-primary: #000000;
+  --color-primary-light: #575757;
+  --color-primary-medium: #555555;
+
+  --color-secondary: #ffffff;
+  --color-secondary-light: #eae9e9;
+  --color-secondary-dark: #8b8a8a;
+
+  --color-accent: #8B7355;
+
+  --color-shadow: #534e4e66;
+
+  --color-background: #F5F5F5;
+  --color-background-light: #F5F3F0;
+  --color-background-dark: #E3E0E0;
+
+  --color-ratings: #FFEB3B;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+   /* 🌚 DARK MODE */
+.dark {
+  --color-primary: #ffffff;
+  --color-primary-light: #cccccc;
+  --color-primary-medium: #999999;
+
+  --color-secondary: #111111;
+  --color-secondary-light: #333333;
+  --color-secondary-dark: #141313;
+
+  --color-accent: #b39b74;
+
+  --color-shadow: #ffffff33;
+
+  --color-background: #121212;
+  --color-background-light: #1e1e1e;
+  --color-background-dark: #000000;
+
+  --color-ratings: #FFEB3B;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+
+   /* ❤️ RED THEME (No dark variant) */
+
+.theme-red {
+  --color-primary: #B91C1C; /* red-700 */
+  --color-primary-light: #DC2626; /* red-600 */
+  --color-primary-medium: #991B1B; /* red-800 */
+
+  --color-secondary: #ffffff;
+  --color-secondary-light: #fef2f2;
+  --color-secondary-dark: #fee2e2;
+
+  --color-accent: #F87171; /* red-400 */
+
+  --color-shadow: #B91C1C33;
+
+  --color-background: #facaca;
+  --color-background-light: #FFEAEA;
+  --color-background-dark: #FECACA;
+
+  --color-ratings: #FBBF24; /* amber-400 */
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+
+   /* 💙 BLUE THEME (No dark variant) */
+
+.theme-blue {
+  --color-primary: #1E3A8A; /* blue-800 */
+  --color-primary-light: #2563EB; /* blue-600 */
+  --color-primary-medium: #1E40AF; /* blue-700 */
+
+  --color-secondary: #ffffff;
+  --color-secondary-light: #f0f8ff;
+  --color-secondary-dark: #bfdbfe;
+
+  --color-accent: #60A5FA; /* blue-400 */
+
+  --color-shadow: #1E3A8A33;
+
+  --color-background: #EFF6FF;
+  --color-background-light: #DBEAFE;
+  --color-background-dark: #BFDBFE;
+
+  --color-ratings: #FBBF24;
 }
+
+
+/* Hide scrollbar but keep scroll functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
